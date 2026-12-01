@@ -1,0 +1,9 @@
+*.ttf binary
+*.woff2 binary
+*.zip binary
+*.glyphs text eol=lf
+dist/en.html linguist-generated
+dist/es.html linguist-generated
+dist/historia-en.html linguist-generated
+dist/historia-es.html linguist-generated
+dist/vendor/** linguist-vendored

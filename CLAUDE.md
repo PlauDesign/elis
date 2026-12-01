@@ -6,6 +6,14 @@ A página `dist/historia.html` traz o artigo sobre a história da ELiS, com esti
 
 A página `dist/sinal.html` é um estudo em 3D do sinal BONITO (`dist/sinal.js`, `dist/sinal.css`, com o three.js em `dist/vendor/`). Essa página só existe em português e fica fora dos buscadores (`noindex`). O mesmo boneco aparece no guia, na seção que lê a palavra BONITO, nos três idiomas; lá o three.js só é baixado quando a seção se aproxima da tela. O movimento ainda aguarda revisão linguística.
 
+## A fonte
+
+Os arquivos da fonte ELiS ficam em `fonts/ttf/` (TTF, família "ELiS") e `fonts/webfonts/` (WOFF2, família "ELiS 26"). O site usa cópias idênticas das WOFF2 em `dist/fonts/`. O pacote de download `dist/downloads/ELiS-Libras <versão>.zip` é gerado por `npm run package` a partir de `fonts/`, `fonts/README.md` e `OFL.txt`; só o pacote da versão atual fica no repositório. `tests/build/test_fontes.py` confere versão, licença no name table, fsType 0 e que os três lugares batem.
+
+Os TTF têm uma tabela `fvar` vazia e um `DSIG` de mentira, de propósito, por compatibilidade com o Microsoft Office. Não remova.
+
+Uma versão nova muda o número em todos os arquivos, no texto do site (`dist/*.html` e `i18n/strings.json`), no `FONTLOG.txt` e em `VERSION` de `tests/build/test_fontes.py`, e ganha um release no GitHub com o pacote anexado. O arquivo de desenho (.glyphs) ainda não está em `sources/`.
+
 ## Fluxo de trabalho (TDD)
 
 1. Antes de mudar o comportamento do site, escreva ou ajuste um teste que descreva o resultado esperado e confirme que ele falha.
