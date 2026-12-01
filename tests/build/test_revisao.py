@@ -6,7 +6,8 @@ DIST = pathlib.Path(__file__).resolve().parents[2] / 'dist'
 
 
 def read(name):
-    return (DIST / name).read_text(encoding='utf-8')
+    # The wording is what is under review; the non-breaking space that keeps a short word with the next one reads as a space.
+    return (DIST / name).read_text(encoding='utf-8').replace('&nbsp;', ' ')
 
 
 class RevisaoEstelitaTest(unittest.TestCase):

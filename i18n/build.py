@@ -40,13 +40,25 @@ KEEP_TEXTS = {
     'Marcio Sal', 'William Dimas', 'Valter Vinícius Costa', 'Rainer Erich Scheichelbauer (Glyphs)', 'Mariângela Estelita Barros (UFG)', 'João Muri / Camila Inácio', 'Mayara Gomes', 'Analu Rodrigues', 'Kathlyn Giaccomini', 'Etc Filmes',
     'pro bono', 'Unicode', 'SignWriting', 'GitHub', '0,5×',
 }
+# A one- or two-letter word that opens a sentence (A, O, Os, Um, É...) stays on the line of the word after it.
+SHORT_AFTER_STOP = re.compile(r'([.!?…]["”’)]?\s+)([A-Za-zÀ-ÿ]{1,2}) ')
+
+
+def bind_short_words(text):
+    return SHORT_AFTER_STOP.sub(r'\1\2&nbsp;', text)
+
+
+def body_text(html, change):
+    """Apply change to every text node of the body."""
+    head, body = html.split('<body', 1)
+    return head + '<body' + re.sub(r'>([^<]+)<', lambda m: '>' + change(m.group(1)) + '<', body)
 
 
 def translate(html, lang):
     missing = []
 
     def text(match):
-        value = match.group(1)
+        value = match.group(1).replace('&nbsp;', ' ')
         if value in STRINGS:
             return '>' + STRINGS[value][lang] + '<'
         if not KEEP.match(value) and value not in KEEP_TEXTS:
@@ -62,7 +74,7 @@ def translate(html, lang):
     head, body = html.split('<body', 1)
     head = re.sub(r'>([^<]+)<', text, head)
     body = re.sub(r'>([^<]+)<', text, body)
-    html = head + '<body' + body
+    html = body_text(head + '<body' + body, bind_short_words)
     html = re.sub(r'\b(alt|title|aria-label|placeholder|content)="([^"]*)"', attr, html)
     return html, missing
 
@@ -108,7 +120,7 @@ def build(check=False):
                 print(f'[{page} {lang}] sem tradução: {value!r}')
                 problems += 1
     for key in STRINGS:
-        if not any(key in source for source in sources.values()):
+        if not any(key in source.replace('&nbsp;', ' ') for source in sources.values()):
             print(f'aviso: texto não encontrado na página: {key[:60]!r}')
     return problems
 

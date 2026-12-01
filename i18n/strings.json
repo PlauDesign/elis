@@ -1,7 +1,7 @@
 {
-"ELiS – Guia de uso da fonte": {
-"en": "ELiS – Font user guide",
-"es": "ELiS – Guía de uso de la fuente"
+"ELiS: Guia de uso da fonte": {
+"en": "ELiS: Font user guide",
+"es": "ELiS: Guía de uso de la fuente"
 },
 "Escrita das": {
 "en": "Writing of",
@@ -31,9 +31,9 @@
 "en": "Font 2.004",
 "es": "Fuente 2.004"
 },
-"ELiS – ESCRITA DAS LÍNGUAS DE SINAIS": {
-"en": "ELiS – WRITING OF SIGN LANGUAGES",
-"es": "ELiS – ESCRITURA DE LAS LENGUAS DE SEÑAS"
+"ELiS: ESCRITA DAS LÍNGUAS DE SINAIS": {
+"en": "ELiS: WRITING OF SIGN LANGUAGES",
+"es": "ELiS: ESCRITURA DE LAS LENGUAS DE SEÑAS"
 },
 "As línguas de sinais": {
 "en": "Sign languages",
@@ -47,9 +47,9 @@
 "en": "written.",
 "es": "escriben."
 },
-"A ELiS – Escrita das Línguas de Sinais – é um sistema criado em 1998 por ": {
-"en": "ELiS – Escrita das Línguas de Sinais, or Writing of Sign Languages – is a system created in 1998 by ",
-"es": "La ELiS – Escrita das Línguas de Sinais, o Escritura de las Lenguas de Señas – es un sistema creado en 1998 por "
+"A ELiS (Escrita das Línguas de Sinais) é um sistema criado em 1998 por ": {
+"en": "ELiS (Escrita das Línguas de Sinais, or Writing of Sign Languages) is a system created in 1998 by ",
+"es": "La ELiS (Escrita das Línguas de Sinais, o Escritura de las Lenguas de Señas) es un sistema creado en 1998 por "
 },
 " para registrar por escrito línguas de sinais como a Libras.": {
 "en": " to record sign languages such as Libras (Brazilian Sign Language) in writing.",
@@ -855,9 +855,9 @@
 "en": "Language",
 "es": "Idioma"
 },
-"ELiS – As línguas de sinais também se escrevem": {
-"en": "ELiS – Sign languages can also be written (video in Portuguese, with Libras interpretation)",
-"es": "ELiS – Las lenguas de señas también se escriben (video en portugués, con interpretación en Libras)"
+"ELiS: as línguas de sinais também se escrevem": {
+"en": "ELiS: sign languages can also be written (video in Portuguese, with Libras interpretation)",
+"es": "ELiS: las lenguas de señas también se escriben (video en portugués, con interpretación en Libras)"
 },
 "Estilo": {
 "en": "Style",
@@ -1263,9 +1263,9 @@
 "en": "The story of ELiS",
 "es": "La historia de ELiS"
 },
-"A história da ELiS – Escrita das Línguas de Sinais": {
-"en": "The story of ELiS – Writing of Sign Languages",
-"es": "La historia de ELiS – Escritura de las Lenguas de Señas"
+"A história da ELiS, Escrita das Línguas de Sinais": {
+"en": "The story of ELiS, Writing of Sign Languages",
+"es": "La historia de ELiS, Escritura de las Lenguas de Señas"
 },
 "A linguista Mariângela Estelita Barros criou a ELiS em 1998 para escrever as línguas de sinais. Esta é a história dessa escrita, do caderno ao teclado.": {
 "en": "Linguist Mariângela Estelita Barros created ELiS in 1998 to write sign languages. This is the story of that script, from notebook to keyboard.",
