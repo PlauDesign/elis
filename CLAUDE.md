@@ -50,4 +50,4 @@ Depois que um PR é mesclado, o push para `main` roda os testes e, se passarem, 
 
 Um push para a branch `staging` faz o mesmo, mas publica em elis-libras.com.br/staging/, com `noindex` em todas as páginas, para a equipe revisar antes de mesclar. O deploy de produção não toca nessa pasta.
 
-O deploy usa estes segredos do repositório: `DEPLOY_HOST`, `DEPLOY_USER`, `DEPLOY_SSH_KEY` e `DEPLOY_KNOWN_HOSTS`. A chave pública correspondente fica no `authorized_keys` do servidor, restrita com `rrsync` à pasta do site, então ela não abre um shell nem escreve fora dessa pasta.
+O deploy usa os segredos `DEPLOY_HOST`, `DEPLOY_USER`, `DEPLOY_SSH_KEY` e `DEPLOY_KNOWN_HOSTS`, guardados nos ambientes do GitHub, não no repositório: `producao` só libera esses segredos para a branch `main`, e `staging` só para a branch `staging`. A chave privada é `~/.ssh/elis_deploy` no Mac de quem configurou o deploy. A `main` só aceita mudanças por pull request com o CI passando. A chave pública correspondente fica no `authorized_keys` do servidor, restrita com `rrsync` à pasta do site, então ela não abre um shell nem escreve fora dessa pasta.
