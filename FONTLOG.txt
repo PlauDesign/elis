@@ -1,0 +1,84 @@
+FONTLOG for the ELiS fonts
+==========================
+
+This file provides detailed information on the ELiS font software. This
+information should be distributed along with the ELiS fonts and any
+derivative works.
+
+
+Basic Font Information
+----------------------
+
+ELiS is a typeface for ELiS (Escrita das Línguas de Sinais), the writing
+system for sign languages created by Mariângela Estelita Barros at the
+Universidade Federal de Goiás (UFG). It writes Libras (Brazilian Sign
+Language) and other sign languages with 96 visographemes in four groups:
+finger configuration, palm orientation, contact point and movement.
+
+The family has four styles: Regular, Bold, Italic and Bold Italic. Each one
+is distributed as TTF, for desktop use, and WOFF2, for websites:
+
+  fonts/ttf/ELiS-*.ttf          desktop fonts (family name "ELiS")
+  fonts/webfonts/ELiS26-*.woff2 web fonts (family name "ELiS 26")
+  fonts/README.md               installation guide, in Portuguese
+
+The fonts use OpenType contextual alternates (init, medi, fina, isol, calt)
+so that the underline that joins visographemes changes shape at the start,
+middle and end of a sequence while the user types.
+
+The static TTF files carry an empty fvar table and a placeholder DSIG table.
+Both are kept on purpose for compatibility with Microsoft Office.
+
+The design source is not yet in this repository. It will be added to
+sources/ once the file that matches the released binaries is published.
+
+The guide at https://elis-libras.com.br shows the character map, the
+keyboard layout and how to write with the fonts.
+
+
+ChangeLog
+---------
+
+2026-12-01 (Plau) ELiS Version 2.005
+- Add the copyright notice, the license description and the license URL to
+  the name table (IDs 0, 13 and 14).
+- Set OS/2 fsType to 0 (installable embedding), as expected for fonts under
+  the SIL Open Font License.
+- Credit the type designers in the name table (ID 9).
+- Outlines, metrics, character map and OpenType features are unchanged from
+  2.004.
+- Publish the TTF and WOFF2 files in fonts/ and build the download package
+  from them with scripts/pacote.py.
+
+2026-10 (Plau) ELiS Version 2.004
+- Public release under the SIL Open Font License 1.1 with the guide at
+  elis-libras.com.br.
+
+
+Acknowledgements
+----------------
+
+If you make modifications, be sure to add your name (N), email (E),
+web address (W) and description (D). This list is in alphabetical order.
+
+N: Ana Laura Ferraz
+W: https://plau.design
+D: Type design
+
+N: Mariângela Estelita Barros
+D: Creator of the ELiS writing system; guidance on the meaning and the
+   drawing of the visographemes
+
+N: Plau
+W: https://plau.design
+D: Type foundry; project, type design and font engineering
+
+N: Rodrigo Saiani
+W: https://plau.design
+D: Type design and font engineering
+
+N: William Dimas
+D: First ELiS font (2010)
+
+Thanks to Rainer Erich Scheichelbauer (Glyphs) for help with the OpenType
+behaviour in Microsoft PowerPoint.

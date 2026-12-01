@@ -1,0 +1,23 @@
+name: Problema no site
+description: Texto, tradução, acessibilidade ou algo que não funciona em elis-libras.com.br.
+labels: [site]
+body:
+  - type: input
+    id: pagina
+    attributes:
+      label: Página
+      placeholder: https://elis-libras.com.br/en.html#mapa
+    validations:
+      required: true
+  - type: textarea
+    id: problema
+    attributes:
+      label: O que aconteceu
+      description: O que você esperava e o que apareceu.
+    validations:
+      required: true
+  - type: input
+    id: navegador
+    attributes:
+      label: Navegador e sistema
+      placeholder: Safari 18 no iPhone, Chrome 140 no Windows 11…

@@ -1,0 +1,41 @@
+name: Problema na fonte
+description: Um visografema com desenho errado, uma sequência que não se liga ou um programa que não aplica as regras da fonte.
+labels: [fonte]
+body:
+  - type: textarea
+    id: problema
+    attributes:
+      label: O que aconteceu
+      description: Descreva o que você esperava ver e o que apareceu.
+    validations:
+      required: true
+  - type: textarea
+    id: texto
+    attributes:
+      label: Texto digitado
+      description: As teclas que você digitou, para podermos reproduzir.
+  - type: input
+    id: programa
+    attributes:
+      label: Programa e versão
+      placeholder: Word 365, PowerPoint 2021, InDesign 2025, Chrome 140…
+    validations:
+      required: true
+  - type: input
+    id: sistema
+    attributes:
+      label: Sistema operacional
+      placeholder: Windows 11, macOS 15…
+    validations:
+      required: true
+  - type: input
+    id: versao
+    attributes:
+      label: Versão da fonte
+      description: Aparece no Catálogo de Fontes (Mac) ou nas propriedades do arquivo (Windows).
+      placeholder: "2.005"
+  - type: textarea
+    id: imagens
+    attributes:
+      label: Capturas de tela
+      description: Arraste as imagens para cá.
