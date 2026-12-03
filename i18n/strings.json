@@ -1,7 +1,7 @@
 {
-"ELiS – Guia de uso da fonte": {
-"en": "ELiS – Font user guide",
-"es": "ELiS – Guía de uso de la fuente"
+"ELiS: Guia de uso da fonte": {
+"en": "ELiS: Font user guide",
+"es": "ELiS: Guía de uso de la fuente"
 },
 "Escrita das": {
 "en": "Writing of",
@@ -27,13 +27,13 @@
 "en": "ELiS: Interactive Guide",
 "es": "ELiS: Guía interactiva"
 },
-"Fonte 2.004": {
-"en": "Font 2.004",
-"es": "Fuente 2.004"
+"Fonte 2.005": {
+"en": "Font 2.005",
+"es": "Fuente 2.005"
 },
-"ELiS – ESCRITA DAS LÍNGUAS DE SINAIS": {
-"en": "ELiS – WRITING OF SIGN LANGUAGES",
-"es": "ELiS – ESCRITURA DE LAS LENGUAS DE SEÑAS"
+"ELiS: ESCRITA DAS LÍNGUAS DE SINAIS": {
+"en": "ELiS: WRITING OF SIGN LANGUAGES",
+"es": "ELiS: ESCRITURA DE LAS LENGUAS DE SEÑAS"
 },
 "As línguas de sinais": {
 "en": "Sign languages",
@@ -47,9 +47,9 @@
 "en": "written.",
 "es": "escriben."
 },
-"A ELiS – Escrita das Línguas de Sinais – é um sistema criado em 1998 por ": {
-"en": "ELiS – Escrita das Línguas de Sinais, or Writing of Sign Languages – is a system created in 1998 by ",
-"es": "La ELiS – Escrita das Línguas de Sinais, o Escritura de las Lenguas de Señas – es un sistema creado en 1998 por "
+"A ELiS (Escrita das Línguas de Sinais) é um sistema criado em 1998 por ": {
+"en": "ELiS (Escrita das Línguas de Sinais, or Writing of Sign Languages) is a system created in 1998 by ",
+"es": "La ELiS (Escrita das Línguas de Sinais, o Escritura de las Lenguas de Señas) es un sistema creado en 1998 por "
 },
 " para registrar por escrito línguas de sinais como a Libras.": {
 "en": " to record sign languages such as Libras (Brazilian Sign Language) in writing.",
@@ -287,9 +287,9 @@
 "en": "Regular, Bold, Italic and Bold Italic.",
 "es": "Regular, Negrita, Cursiva y Negrita Cursiva."
 },
-"Versão 2.004: quatro TTF para Mac e Windows, quatro WOFF2 para sites e o guia de uso. Gratuita, sob a ": {
-"en": "Version 2.004: four TTF files for Mac and Windows, four WOFF2 files for websites and the user guide. Free, under the ",
-"es": "Versión 2.004: cuatro TTF para Mac y Windows, cuatro WOFF2 para sitios web y la guía de uso. Gratuita, bajo la "
+"Versão 2.005: quatro TTF para Mac e Windows, quatro WOFF2 para sites e o guia de uso. Gratuita, sob a ": {
+"en": "Version 2.005: four TTF files for Mac and Windows, four WOFF2 files for websites and the user guide. Free, under the ",
+"es": "Versión 2.005: cuatro TTF para Mac y Windows, cuatro WOFF2 para sitios web y la guía de uso. Gratuita, bajo la "
 },
 "licença SIL Open Font License 1.1": {
 "en": "SIL Open Font License 1.1",
@@ -715,9 +715,9 @@
 "en": ", printed pages 348–350: context and charts attributed to Barros (2016). ",
 "es": ", páginas impresas 348–350: contexto y cuadros atribuidos a Barros (2016). "
 },
-": organização das entradas. Arquivos ELiS Regular, Bold, Italic e BoldItalic, versão 2.004: desenhos e recursos da fonte.": {
-"en": ": organization of the inputs. ELiS Regular, Bold, Italic and BoldItalic files, version 2.004: drawings and features of the font.",
-"es": ": organización de las entradas. Archivos ELiS Regular, Bold, Italic y BoldItalic, versión 2.004: dibujos y recursos de la fuente."
+": organização das entradas. Arquivos ELiS Regular, Bold, Italic e BoldItalic, versão 2.005: desenhos e recursos da fonte.": {
+"en": ": organization of the inputs. ELiS Regular, Bold, Italic and BoldItalic files, version 2.005: drawings and features of the font.",
+"es": ": organización de las entradas. Archivos ELiS Regular, Bold, Italic y BoldItalic, versión 2.005: dibujos y recursos de la fuente."
 },
 "Os exemplos de digitação não constituem validação linguística de sinais.": {
 "en": "The typing examples do not constitute linguistic validation of signs.",
@@ -731,9 +731,9 @@
 "en": "Typographic colophon",
 "es": "Colofón tipográfico"
 },
-" · Símbolos e exemplos de escrita nos estilos Regular, Negrito, Itálico e Negrito Itálico. Versão 2.004.": {
-"en": " · Symbols and writing examples in the Regular, Bold, Italic and Bold Italic styles. Version 2.004.",
-"es": " · Símbolos y ejemplos de escritura en los estilos Regular, Negrita, Cursiva y Negrita Cursiva. Versión 2.004."
+" · Símbolos e exemplos de escrita nos estilos Regular, Negrito, Itálico e Negrito Itálico. Versão 2.005.": {
+"en": " · Symbols and writing examples in the Regular, Bold, Italic and Bold Italic styles. Version 2.005.",
+"es": " · Símbolos y ejemplos de escritura en los estilos Regular, Negrita, Cursiva y Negrita Cursiva. Versión 2.005."
 },
 " · Fonte proporcional dos títulos, textos e interface, com a largura Condensed nos destaques. Desenhada pela Plau.": {
 "en": " · Proportional typeface for headings, text and interface, with the Condensed width for highlights. Designed by Plau.",
@@ -835,9 +835,9 @@
 "en": "Meet the teams",
 "es": "Conoce a los equipos"
 },
-"FONTE · VERSÃO 2.004": {
-"en": "FONT · VERSION 2.004",
-"es": "FUENTE · VERSIÓN 2.004"
+"FONTE · VERSÃO 2.005": {
+"en": "FONT · VERSION 2.005",
+"es": "FUENTE · VERSIÓN 2.005"
 },
 "Explore o mapa de teclas e experimente os quatro estilos da fonte ELiS, Escrita das Línguas de Sinais.": {
 "en": "Explore the key map and try the four styles of the ELiS font, a writing system for sign languages.",
@@ -855,9 +855,9 @@
 "en": "Language",
 "es": "Idioma"
 },
-"ELiS – As línguas de sinais também se escrevem": {
-"en": "ELiS – Sign languages can also be written (video in Portuguese, with Libras interpretation)",
-"es": "ELiS – Las lenguas de señas también se escriben (video en portugués, con interpretación en Libras)"
+"ELiS: as línguas de sinais também se escrevem": {
+"en": "ELiS: sign languages can also be written (video in Portuguese, with Libras interpretation)",
+"es": "ELiS: las lenguas de señas también se escriben (video en portugués, con interpretación en Libras)"
 },
 "Estilo": {
 "en": "Style",
@@ -1263,9 +1263,9 @@
 "en": "The story of ELiS",
 "es": "La historia de ELiS"
 },
-"A história da ELiS – Escrita das Línguas de Sinais": {
-"en": "The story of ELiS – Writing of Sign Languages",
-"es": "La historia de ELiS – Escritura de las Lenguas de Señas"
+"A história da ELiS, Escrita das Línguas de Sinais": {
+"en": "The story of ELiS, Writing of Sign Languages",
+"es": "La historia de ELiS, Escritura de las Lenguas de Señas"
 },
 "A linguista Mariângela Estelita Barros criou a ELiS em 1998 para escrever as línguas de sinais. Esta é a história dessa escrita, do caderno ao teclado.": {
 "en": "Linguist Mariângela Estelita Barros created ELiS in 1998 to write sign languages. This is the story of that script, from notebook to keyboard.",
@@ -1443,9 +1443,9 @@
 "en": "ELiS is made up of 96 visographemes divided into 4 groups: fingers, palm, point of articulation and type of movement. Each visographeme is placed strategically on an ordinary computer keyboard.",
 "es": "ELiS está compuesta por 96 visografemas divididos en 4 grupos: dedos, palma, punto de articulación y tipo de movimiento. Cada visografema está ubicado estratégicamente en el teclado común de la computadora."
 },
-"Visografemas organizados conforme “teclas detalhadas beta”. Todos os desenhos usam os arquivos ELiS, versão 2.004.": {
-"en": "Visographemes organized according to the “detailed keys beta” chart. All drawings use the ELiS files, version 2.004.",
-"es": "Visografemas organizados según “teclas detalladas beta”. Todos los dibujos usan los archivos ELiS, versión 2.004."
+"Visografemas organizados conforme “teclas detalhadas beta”. Todos os desenhos usam os arquivos ELiS, versão 2.005.": {
+"en": "Visographemes organized according to the “detailed keys beta” chart. All drawings use the ELiS files, version 2.005.",
+"es": "Visografemas organizados según “teclas detalladas beta”. Todos los dibujos usan los archivos ELiS, versión 2.005."
 },
 "Cada tecla, um visografema": {
 "en": "One key, one visographeme",

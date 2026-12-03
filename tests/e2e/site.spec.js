@@ -26,7 +26,7 @@ for (const p of PAGES) {
 }
 
 test('o ZIP da fonte e a licença estão disponíveis', async ({ request }) => {
-  const zip = await request.get('/downloads/ELiS-Libras%202.004.zip');
+  const zip = await request.get('/downloads/ELiS-Libras%202.005.zip');
   expect(zip.status()).toBe(200);
   expect((await zip.body()).subarray(0, 2).toString()).toBe('PK');
   const license = await request.get('/downloads/OFL.txt');
@@ -59,5 +59,20 @@ for (const p of PAGES) {
     await page.goto(p.path);
     const link = page.locator('footer').getByRole('link', { name: CONTRIBUTE[p.code].footer });
     await expect(link).toHaveAttribute('href', REPO);
+  });
+}
+
+const FIRST_CONTACT = {
+  PT: ['Primeiro contato', 'Luísa de Castro Freitas (diagramadora, Tutti Editora)'],
+  EN: ['First contact', 'Luísa de Castro Freitas (layout designer, Tutti Editora)'],
+  ES: ['Primer contacto', 'Luísa de Castro Freitas (maquetadora, Tutti Editora)'],
+};
+
+for (const p of [...PAGES, ...STORY_PAGES]) {
+  test(`${p.path}: os créditos trazem o nome completo de Luísa`, async ({ page }) => {
+    await page.goto(p.path);
+    const [role, name] = FIRST_CONTACT[p.code];
+    const item = page.locator('dl > div').filter({ has: page.locator('dt', { hasText: role }) });
+    await expect(item.locator('dd')).toHaveText(name);
   });
 }

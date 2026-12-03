@@ -6,6 +6,14 @@ A página `dist/historia.html` traz o artigo sobre a história da ELiS, com esti
 
 A página `dist/sinal.html` é um estudo em 3D do sinal BONITO (`dist/sinal.js`, `dist/sinal.css`, com o three.js em `dist/vendor/`). Essa página só existe em português e fica fora dos buscadores (`noindex`). O mesmo boneco aparece no guia, na seção que lê a palavra BONITO, nos três idiomas; lá o three.js só é baixado quando a seção se aproxima da tela. O movimento ainda aguarda revisão linguística.
 
+## A fonte
+
+Os arquivos da fonte ELiS ficam em `fonts/ttf/` (TTF, família "ELiS") e `fonts/webfonts/` (WOFF2, família "ELiS 26"). O site usa cópias idênticas das WOFF2 em `dist/fonts/`. O pacote de download `dist/downloads/ELiS-Libras <versão>.zip` é gerado por `npm run package` a partir de `fonts/`, `fonts/README.md` e `OFL.txt`; só o pacote da versão atual fica no repositório. `tests/build/test_fontes.py` confere versão, licença no name table, fsType 0 e que os três lugares batem.
+
+Os TTF têm uma tabela `fvar` vazia e um `DSIG` de mentira, de propósito, por compatibilidade com o Microsoft Office. Não remova.
+
+Uma versão nova muda o número em todos os arquivos, no texto do site (`dist/*.html` e `i18n/strings.json`), no `FONTLOG.txt` e em `VERSION` de `tests/build/test_fontes.py`, e ganha um release no GitHub com o pacote anexado. O arquivo de desenho (.glyphs) ainda não está em `sources/`.
+
 ## Fluxo de trabalho (TDD)
 
 1. Antes de mudar o comportamento do site, escreva ou ajuste um teste que descreva o resultado esperado e confirme que ele falha.
@@ -42,4 +50,4 @@ Depois que um PR é mesclado, o push para `main` roda os testes e, se passarem, 
 
 Um push para a branch `staging` faz o mesmo, mas publica em elis-libras.com.br/staging/, com `noindex` em todas as páginas, para a equipe revisar antes de mesclar. O deploy de produção não toca nessa pasta.
 
-O deploy usa estes segredos do repositório: `DEPLOY_HOST`, `DEPLOY_USER`, `DEPLOY_SSH_KEY` e `DEPLOY_KNOWN_HOSTS`. A chave pública correspondente fica no `authorized_keys` do servidor, restrita com `rrsync` à pasta do site, então ela não abre um shell nem escreve fora dessa pasta.
+O deploy usa os segredos `DEPLOY_HOST`, `DEPLOY_USER`, `DEPLOY_SSH_KEY` e `DEPLOY_KNOWN_HOSTS`, guardados nos ambientes do GitHub, não no repositório: `producao` só libera esses segredos para a branch `main`, e `staging` só para a branch `staging`. A chave privada é `~/.ssh/elis_deploy` no Mac de quem configurou o deploy. A `main` só aceita mudanças por pull request com o CI passando. A chave pública correspondente fica no `authorized_keys` do servidor, restrita com `rrsync` à pasta do site, então ela não abre um shell nem escreve fora dessa pasta.

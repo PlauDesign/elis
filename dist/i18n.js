@@ -13,10 +13,10 @@ en: {
 'Sem tecla própria': 'No key of its own',
 'Não foi possível carregar o repertório. Selecione Todos novamente para tentar.': 'The repertoire could not be loaded. Select All again to retry.',
 'Todos': 'All',
-'01 · Configuração de dedos – tg: polegar e demais dedos estendidos, na descrição do exemplo de Barros.': '01 · Finger configuration – tg: thumb and other fingers extended, as described in Barros’s example.',
-'02 · Orientação da palma – ç: palma voltada para trás.': '02 · Palm orientation – ç: palm facing backward.',
-'03 · Ponto de articulação – Q: a mão se posiciona à frente do rosto. Não há indicação de contato.': '03 · Point of articulation – Q: the hand is placed in front of the face. There is no indication of contact.',
-'04 · Movimento – Ä: fechar os dedos um a um, sem repetição (tamborilar).': '04 · Movement – Ä: close the fingers one by one, without repetition (drumming).',
+'01 · Configuração de dedos (tg): polegar e demais dedos estendidos, na descrição do exemplo de Barros.': '01 · Finger configuration (tg): thumb and other fingers extended, as described in Barros’s example.',
+'02 · Orientação da palma (ç): palma voltada para trás.': '02 · Palm orientation (ç): palm facing backward.',
+'03 · Ponto de articulação (Q): a mão se posiciona à frente do rosto. Não há indicação de contato.': '03 · Point of articulation (Q): the hand is placed in front of the face. There is no indication of contact.',
+'04 · Movimento (Ä): fechar os dedos um a um, sem repetição (tamborilar).': '04 · Movement (Ä): close the fingers one by one, without repetition (drumming).',
 'Reproduzir leitura': 'Play reading',
 'Pausar leitura': 'Pause reading',
 'Reproduzir sinal': 'Play sign',
@@ -150,7 +150,7 @@ en: {
 'Pressione Shift + {0}. Confira se Caps Lock está desligado.': 'Press Shift + {0}. Make sure Caps Lock is off.',
 'Digite {0} diretamente, com Caps Lock desligado.': 'Type {0} directly, with Caps Lock off.',
 'Com teclado numérico': 'With a numeric keypad',
-'Alt + {0} – mantenha Alt pressionado e digite {0} no teclado numérico, com Num Lock ativo. Código Windows-1252; confira o resultado no seu aplicativo.': 'Alt + {0} – hold Alt and type {0} on the numeric keypad, with Num Lock on. Windows-1252 code; check the result in your application.',
+'Alt + {0}: mantenha Alt pressionado e digite {0} no teclado numérico, com Num Lock ativo. Código Windows-1252; confira o resultado no seu aplicativo.': 'Alt + {0}: hold Alt and type {0} on the numeric keypad, with Num Lock on. Windows-1252 code; check the result in your application.',
 'No Word para Windows': 'In Word for Windows',
 'Digite {0}, selecione somente esses quatro caracteres e pressione Alt + X. Depois aplique a fonte ELiS. Esse atalho é do Word; não é um atalho geral do Windows.': 'Type {0}, select only those four characters and press Alt + X. Then apply the ELiS font. This shortcut belongs to Word; it is not a general Windows shortcut.',
 'Em outros editores': 'In other editors',
@@ -230,10 +230,10 @@ es: {
 'Sem tecla própria': 'Sin tecla propia',
 'Não foi possível carregar o repertório. Selecione Todos novamente para tentar.': 'No se pudo cargar el repertorio. Selecciona Todos de nuevo para intentarlo.',
 'Todos': 'Todos',
-'01 · Configuração de dedos – tg: polegar e demais dedos estendidos, na descrição do exemplo de Barros.': '01 · Configuración de dedos – tg: pulgar y demás dedos extendidos, según la descripción del ejemplo de Barros.',
-'02 · Orientação da palma – ç: palma voltada para trás.': '02 · Orientación de la palma – ç: palma hacia atrás.',
-'03 · Ponto de articulação – Q: a mão se posiciona à frente do rosto. Não há indicação de contato.': '03 · Punto de articulación – Q: la mano se coloca delante del rostro. No hay indicación de contacto.',
-'04 · Movimento – Ä: fechar os dedos um a um, sem repetição (tamborilar).': '04 · Movimiento – Ä: cerrar los dedos uno a uno, sin repetición (tamborilear).',
+'01 · Configuração de dedos (tg): polegar e demais dedos estendidos, na descrição do exemplo de Barros.': '01 · Configuración de dedos (tg): pulgar y demás dedos extendidos, según la descripción del ejemplo de Barros.',
+'02 · Orientação da palma (ç): palma voltada para trás.': '02 · Orientación de la palma (ç): palma hacia atrás.',
+'03 · Ponto de articulação (Q): a mão se posiciona à frente do rosto. Não há indicação de contato.': '03 · Punto de articulación (Q): la mano se coloca delante del rostro. No hay indicación de contacto.',
+'04 · Movimento (Ä): fechar os dedos um a um, sem repetição (tamborilar).': '04 · Movimiento (Ä): cerrar los dedos uno a uno, sin repetición (tamborilear).',
 'Reproduzir leitura': 'Reproducir lectura',
 'Pausar leitura': 'Pausar lectura',
 'Reproduzir sinal': 'Reproducir seña',
@@ -367,7 +367,7 @@ es: {
 'Pressione Shift + {0}. Confira se Caps Lock está desligado.': 'Presiona Mayús + {0}. Comprueba que Bloq Mayús esté desactivado.',
 'Digite {0} diretamente, com Caps Lock desligado.': 'Escribe {0} directamente, con Bloq Mayús desactivado.',
 'Com teclado numérico': 'Con teclado numérico',
-'Alt + {0} – mantenha Alt pressionado e digite {0} no teclado numérico, com Num Lock ativo. Código Windows-1252; confira o resultado no seu aplicativo.': 'Alt + {0} – mantén pulsado Alt y escribe {0} en el teclado numérico, con Bloq Num activado. Código Windows-1252; revisa el resultado en tu aplicación.',
+'Alt + {0}: mantenha Alt pressionado e digite {0} no teclado numérico, com Num Lock ativo. Código Windows-1252; confira o resultado no seu aplicativo.': 'Alt + {0}: mantén pulsado Alt y escribe {0} en el teclado numérico, con Bloq Num activado. Código Windows-1252; revisa el resultado en tu aplicación.',
 'No Word para Windows': 'En Word para Windows',
 'Digite {0}, selecione somente esses quatro caracteres e pressione Alt + X. Depois aplique a fonte ELiS. Esse atalho é do Word; não é um atalho geral do Windows.': 'Escribe {0}, selecciona solo esos cuatro caracteres y presiona Alt + X. Después aplica la fuente ELiS. Este atajo es de Word; no es un atajo general de Windows.',
 'Em outros editores': 'En otros editores',
@@ -439,5 +439,6 @@ es: {
 };
 function T(text, ...args) {
   const out = I18N[LANG]?.[text] ?? text;
-  return out.replace(/\{(\d)\}/g, (_, i) => args[Number(i)]);
+  // A one- or two-letter word that opens a sentence stays on the line of the word after it.
+  return out.replace(/\{(\d)\}/g, (_, i) => args[Number(i)]).replace(/([.!?…]["”’)]?\s+)([A-Za-zÀ-ÿ]{1,2}) /g, '$1$2\u00a0');
 }
